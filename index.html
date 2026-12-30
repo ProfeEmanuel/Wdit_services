@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WDIT — Página + Reels que levam cliente pro seu WhatsApp | Araucária-PR</title>
+<meta name="description" content="Criação de página de vendas e pacotes de Reels prontos para negócios de Araucária-PR. 10 vídeos em até 72h, sem você gravar nada. Peça um exemplo grátis.">
+<style>
+:root{--bg:#0b1220;--card:#111a2e;--line:#1e2b47;--txt:#eef2fb;--mut:#9fb0cc;--acc:#25d366;--acc2:#3b82f6;--gold:#f5c451}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--txt);line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;background:rgba(11,18,32,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0}
+.logo{font-weight:800;font-size:1.35rem;letter-spacing:.5px}.logo span{color:var(--acc)}
+.nav a.btn{padding:9px 16px}
+.btn{display:inline-block;background:var(--acc);color:#06280f;font-weight:700;padding:14px 26px;border-radius:999px;transition:.2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(37,211,102,.35)}
+.btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
+.hero{padding:72px 0 56px;text-align:center;background:radial-gradient(700px 340px at 50% -60px,rgba(59,130,246,.28),transparent)}
+.hero .tag{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:5px 14px;color:var(--mut);font-size:.85rem;margin-bottom:18px}
+.hero h1{font-size:clamp(1.9rem,5vw,3.1rem);line-height:1.15;max-width:820px;margin:0 auto 16px}
+.hero h1 em{font-style:normal;color:var(--acc)}
+.hero p{color:var(--mut);max-width:640px;margin:0 auto 30px;font-size:1.08rem}
+.hero .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+section{padding:60px 0}
+h2{font-size:clamp(1.5rem,3.5vw,2.1rem);text-align:center;margin-bottom:10px}
+.sub{text-align:center;color:var(--mut);max-width:620px;margin:0 auto 38px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+.card h3{margin-bottom:8px;font-size:1.15rem}
+.card p{color:var(--mut);font-size:.96rem}
+.price{font-size:2rem;font-weight:800;margin:12px 0 4px}
+.price small{font-size:.9rem;color:var(--mut);font-weight:400}
+.card ul{list-style:none;margin:14px 0 22px;color:var(--mut);font-size:.95rem}
+.card li{padding:5px 0 5px 24px;position:relative}
+.card li::before{content:"✓";position:absolute;left:0;color:var(--acc);font-weight:800}
+.card .btn{width:100%;text-align:center}
+.card.hot{border-color:var(--gold);position:relative}
+.badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--gold);color:#3a2a00;font-weight:800;font-size:.78rem;padding:4px 14px;border-radius:999px;white-space:nowrap}
+.old{color:var(--mut);text-decoration:line-through;font-size:1rem}
+.port{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.work{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.work .thumb{height:190px;display:flex;align-items:center;justify-content:center;font-size:3rem;background:linear-gradient(135deg,#16263f,#1d3a5f)}
+.work .body{padding:20px}
+.work h3{margin-bottom:6px}.work p{color:var(--mut);font-size:.94rem;margin-bottom:14px}
+.work a.link{color:var(--acc2);font-weight:700}
+.reels{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;justify-items:center}
+.reel{width:min(260px,100%)}
+.reel video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:16px;border:1px solid var(--line);background:#000}
+.reel p{text-align:center;color:var(--mut);font-size:.9rem;margin-top:8px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:s}
+.step{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.step::before{counter-increment:s;content:counter(s);display:flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:50%;background:var(--acc);color:#06280f;font-weight:800;margin-bottom:12px}
+.step p{color:var(--mut);font-size:.95rem}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:700}
+details p{color:var(--mut);margin-top:8px;font-size:.95rem}
+.final{text-align:center;background:radial-gradient(600px 300px at 50% 120%,rgba(37,211,102,.22),transparent)}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mut);font-size:.9rem;text-align:center}
+.float{position:fixed;right:18px;bottom:18px;background:var(--acc);color:#06280f;font-weight:800;padding:14px 20px;border-radius:999px;box-shadow:0 10px 28px rgba(0,0,0,.45);z-index:20}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<div class="logo">WDIT<span>.</span></div>
+<a class="btn" href="https://wa.me/5541984007793?text=Oi!%20Quero%20um%20exemplo%20gr%C3%A1tis%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Exemplo grátis</a>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<div class="tag">Negócios de Araucária-PR e região</div>
+<h1>Sua página e seus vídeos levando cliente <em>direto pro seu WhatsApp</em></h1>
+<p>Você não grava nada, não edita nada e não aprende ferramenta nenhuma. A WDIT monta a página do seu negócio e os vídeos prontos para postar — você só aprova e recebe as mensagens.</p>
+<div class="cta">
+<a class="btn" href="https://wa.me/5541984007793?text=Oi!%20Quero%20um%20exemplo%20gr%C3%A1tis%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Pedir exemplo grátis no WhatsApp</a>
+<a class="btn ghost" href="#precos">Ver pacotes e preços</a>
+</div>
+</div></div>
+
+<section id="servicos"><div class="wrap">
+<h2>O que a WDIT faz por você</h2>
+<p class="sub">Dois produtos simples, feitos para negócio local que vive de WhatsApp: barbearia, lanchonete, estética, loja, pet shop, academia e prestador de serviço.</p>
+<div class="grid">
+<div class="card"><h3>🎬 Reels prontos</h3><p>Vídeos curtos com roteiro, narração, legenda na tela, capa e texto do post. Prontos para Instagram, TikTok e Facebook, sem você aparecer.</p></div>
+<div class="card"><h3>🌐 Página WhatsApp</h3><p>Uma página única e profissional com seus serviços, preços, fotos e botão direto para o seu WhatsApp. É o link que você coloca na bio e manda para o cliente.</p></div>
+<div class="card"><h3>⚡ Entrega rápida</h3><p>Reels em até 72h e página em até 5 dias depois da entrada e do material. Metade na entrada, metade só na entrega.</p></div>
+</div>
+</div></section>
+
+<section id="portfolio"><div class="wrap">
+<h2>Portfólio</h2>
+<p class="sub">Exemplos reais de páginas e o formato dos vídeos que você recebe.</p>
+<div class="port">
+<div class="work"><div class="thumb">💈</div><div class="body">
+<h3>Barbearia Urban</h3><p>Página de barbearia com serviços, preços e agendamento pelo WhatsApp.</p>
+<a class="link" href="https://barbeariaurban.vercel.app" target="_blank" rel="noopener">Abrir exemplo →</a></div></div>
+<div class="work"><div class="thumb">✨</div><div class="body">
+<h3>Aura Estética</h3><p>Página de clínica de estética com procedimentos e chamada direta para o WhatsApp.</p>
+<a class="link" href="https://aura-est-tica-zeta.vercel.app" target="_blank" rel="noopener">Abrir exemplo →</a></div></div>
+<div class="work"><div class="thumb">📱</div><div class="body">
+<h3>@wdit_services</h3><p>Nosso Instagram, com demonstrações por nicho e bastidores de produção toda semana.</p>
+<a class="link" href="https://www.instagram.com/wdit_services/" target="_blank" rel="noopener">Ver Instagram →</a></div></div>
+</div>
+
+<h2 style="margin-top:56px">Exemplos de Reels</h2>
+<p class="sub">Vídeos de demonstração do formato (negócios fictícios). O seu vem com seu nome, seus serviços e seu WhatsApp.</p>
+<div class="port">
+<div class="work"><div class="thumb">💈</div><div class="body"><h3>Reel de barbearia</h3><p>Exemplo do formato publicado no nosso Instagram.</p><a class="link" href="https://www.instagram.com/reel/DhlKRTPz-WZ/" target="_blank" rel="noopener">Assistir no Instagram →</a></div></div>
+<div class="work"><div class="thumb">🍔</div><div class="body"><h3>Reel de hamburgueria</h3><p>Mesmo formato para lanchonete e delivery: oferta, narração e chamada para pedir.</p><a class="link" href="https://wa.me/5541984007793?text=Oi!%20Quero%20ver%20o%20exemplo%20de%20Reel%20para%20hamburgueria." target="_blank" rel="noopener">Pedir esse exemplo →</a></div></div>
+<div class="work"><div class="thumb">✨</div><div class="body"><h3>Reel de estética</h3><p>Procedimento em destaque, benefício claro e agendamento pelo WhatsApp.</p><a class="link" href="https://wa.me/5541984007793?text=Oi!%20Quero%20ver%20o%20exemplo%20de%20Reel%20para%20est%C3%A9tica." target="_blank" rel="noopener">Pedir esse exemplo →</a></div></div>
+</div>
+</div></section>
+
+<section id="precos"><div class="wrap">
+<h2>Pacotes e preços</h2>
+<p class="sub">Preço fechado, sem surpresa. 50% de entrada no Pix e 50% na entrega.</p>
+<div class="grid">
+<div class="card">
+<h3>10 Reels prontos</h3>
+<div class="price">R$ 497</div>
+<ul><li>10 vídeos verticais com narração e legenda</li><li>Capa e texto de cada post</li><li>1 rodada de ajustes</li><li>Entrega em até 72h</li></ul>
+<a class="btn ghost" href="https://wa.me/5541984007793?text=Oi!%20Quero%20o%20pacote%20de%2010%20Reels%20por%20R%24%20497." target="_blank" rel="noopener">Quero os Reels</a>
+</div>
+<div class="card hot">
+<div class="badge">⭐ Mais escolhido</div>
+<h3>Combo Vitrine Completa</h3>
+<div class="price"><span class="old">R$ 1.194</span> R$ 997</div>
+<ul><li>10 Reels prontos para postar</li><li>Página WhatsApp completa</li><li>Economia de R$ 197 no combo</li><li>Entrega em até 5 dias</li></ul>
+<a class="btn" href="https://wa.me/5541984007793?text=Oi!%20Quero%20o%20Combo%20Vitrine%20Completa%20por%20R%24%20997." target="_blank" rel="noopener">Quero o combo</a>
+</div>
+<div class="card">
+<h3>Página WhatsApp</h3>
+<div class="price">R$ 697</div>
+<ul><li>Página única com serviços e preços</li><li>Botão direto para o seu WhatsApp</li><li>Textos escritos para vender</li><li>Entrega em até 5 dias</li></ul>
+<a class="btn ghost" href="https://wa.me/5541984007793?text=Oi!%20Quero%20a%20P%C3%A1gina%20WhatsApp%20por%20R%24%20697." target="_blank" rel="noopener">Quero a página</a>
+</div>
+</div>
+<p class="sub" style="margin-top:26px">Depois da primeira entrega: <strong>20 Reels por mês por R$ 897/mês</strong> e manutenção da página por R$ 49/mês.</p>
+</div></section>
+
+<section><div class="wrap">
+<h2>Como funciona</h2>
+<p class="sub">Do primeiro oi à entrega, sem você precisar entender de tecnologia.</p>
+<div class="steps">
+<div class="step"><h3>Exemplo grátis</h3><p>Você chama no WhatsApp e montamos 1 vídeo de exemplo do seu negócio, sem custo e sem compromisso.</p></div>
+<div class="step"><h3>Entrada + material</h3><p>Gostou? 50% de entrada no Pix e você manda fotos, serviços, preços e seu WhatsApp.</p></div>
+<div class="step"><h3>Produção</h3><p>Montamos tudo e te mostramos para aprovar. Ajustes da rodada incluída sem custo extra.</p></div>
+<div class="step"><h3>Entrega</h3><p>Arquivos e página na sua mão, segunda metade do pagamento e é só postar e responder o WhatsApp.</p></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>Perguntas frequentes</h2>
+<p class="sub"></p>
+<details><summary>Preciso gravar vídeo ou aparecer?</summary><p>Não. Os vídeos usam fotos do seu negócio (ou imagens ilustrativas) com narração profissional e texto na tela. Você só aprova.</p></details>
+<details><summary>Isso garante vendas?</summary><p>Ninguém sério garante venda. O que garantimos é conteúdo profissional pronto para postar e uma página que leva o interessado direto para o seu WhatsApp, sem fricção.</p></details>
+<details><summary>Preciso passar a senha do meu Instagram?</summary><p>Nunca. Entregamos os arquivos prontos e você posta pelo seu próprio celular, ou agenda pelo aplicativo.</p></details>
+<details><summary>E se eu não gostar?</summary><p>Todo pacote inclui rodada de ajustes de texto, preço e foto. E você vê um exemplo grátis antes de pagar qualquer coisa.</p></details>
+<details><summary>Como pago?</summary><p>Pix, metade na entrada para começar e metade na entrega dos arquivos.</p></details>
+</div></section>
+
+<section class="final"><div class="wrap">
+<h2>Quer ver como ficaria no seu negócio?</h2>
+<p class="sub">Peça o exemplo grátis agora. Se não fizer sentido, você não perdeu nada — e o vídeo de exemplo é seu.</p>
+<a class="btn" href="https://wa.me/5541984007793?text=Oi!%20Quero%20um%20exemplo%20gr%C3%A1tis%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">Chamar no WhatsApp (41) 98400-7793</a>
+</div></section>
+
+<footer><div class="wrap">
+WDIT — Web Development Innovation Technology · Araucária-PR<br>
+<a href="https://www.instagram.com/wdit_services/" target="_blank" rel="noopener">@wdit_services</a> · <a href="https://wa.me/5541984007793" target="_blank" rel="noopener">(41) 98400-7793</a>
+</div></footer>
+
+<a class="float" href="https://wa.me/5541984007793?text=Oi!%20Quero%20um%20exemplo%20gr%C3%A1tis%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener">💬 WhatsApp</a>
+</body>
+</html>
